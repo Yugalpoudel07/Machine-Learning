@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Secrets / environment
+.env
+.env.*
+*.key
+secrets*.json
+credentials*.json
+
+# Learning resources (kept locally, not in the repo)
+*.pdf
+*.pptx
+*.ppt
+
+# Large model files & downloaded data
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.bin.gz
+*.zip
+*.tar.gz
+models/
+checkpoints/
+data/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
